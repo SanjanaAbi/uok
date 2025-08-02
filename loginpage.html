@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome to UOK</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Courier New", monospace;
+      background-image: url('background.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 100vh;
+      color: black;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.6);
+      position: absolute;
+      top: 0;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .logo {
+      font-size: 1.5em;
+      font-weight: bold;
+      color: black;
+      text-decoration: none;
+    }
+
+    .about-button {
+      font-size: 1em;
+      color: black;
+      text-decoration: underline;
+      cursor: pointer;
+      background: none;
+      border: none;
+      font-family: "Courier New", monospace;
+    }
+
+    .center-content {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 100%;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3em;
+      font-weight: bold;
+      margin-bottom: 30px;
+      background-color: rgba(255, 255, 255, 0.7);
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    .buttons a {
+      font-size: 0.9em;
+      padding: 10px 20px;
+      text-decoration: none;
+      color: white;
+      background-color: #c8a2c8;
+      border: none;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+      font-family: "Courier New", monospace;
+    }
+
+    .buttons a:hover {
+      background-color: #b191b9;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 100;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0,0,0,0.6);
+    }
+
+    .modal-content {
+      background-color: white;
+      margin: 10% auto;
+      padding: 20px;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 600px;
+      color: black;
+      text-align: left;
+      font-size: 1em;
+      line-height: 1.6;
+      font-family: "Courier New", monospace;
+    }
+
+    .close {
+      color: black;
+      float: right;
+      font-size: 1.5em;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: rgba(255, 255, 255, 0.6);
+      padding: 15px;
+      text-align: center;
+      font-family: "Courier New", monospace;
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+    }
+
+    footer a {
+      color: black;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#" class="logo">UOK</a>
+    <button class="about-button" id="aboutBtn">About Us</button>
+  </header>
+
+  <div class="center-content">
+    <h1>Welcome to UOK</h1>
+    <div class="buttons">
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign Up</a>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="aboutModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2>About Us</h2>
+      <p>
+        Welcome to our mental health support community. Whether you're feeling overwhelmed by academic pressure, social challenges, or emotional stress—you are not alone, and you've come to the right place.
+      </p>
+      <p>
+        This platform provides a safe, confidential, and judgment-free space where you can express yourself, seek support, and find practical ways to cope with life’s challenges. You're also welcome to connect with others facing similar struggles, share experiences, and offer mutual understanding.
+      </p>
+      <p>
+        Whether you're looking for guidance, encouragement, or simply someone to listen, we’re here for you—every step of the way.
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    Contact us at: <a href="mailto:info@uok.edu">info@uok.edu</a>
+  </footer>
+
+  <script>
+    const modal = document.getElementById("aboutModal");
+    const btn = document.getElementById("aboutBtn");
+    const closeBtn = document.getElementById("closeModal");
+
+    btn.onclick = function() {
+      modal.style.display = "block";
+    }
+
+    closeBtn.onclick = function() {
+      modal.style.display = "none";
+    }
+
+    window.onclick = function(event) {
+      if (event.target == modal) {
+        modal.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
